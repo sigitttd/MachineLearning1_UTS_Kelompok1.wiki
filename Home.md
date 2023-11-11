@@ -1,4 +1,4 @@
-Klasterisasi
+**Klasterisasi**
 
 Klasterisasi adalah metode pengelompokan data yang bertujuan untuk mengelompokkan data yang serupa ke dalam satu kelompok dan data yang berbeda ke dalam kelompok yang berbeda pula[1]. Klasterisasi berguna untuk memahami struktur data, mengidentifikasi pola, dan mempermudah analisis data[3]. Jenis-jenis klasterisasi antara lain:
 
@@ -6,7 +6,7 @@ Klasterisasi adalah metode pengelompokan data yang bertujuan untuk mengelompokka
 - Partitioning Clustering : Metode klasterisasi yang membagi data ke dalam kelompok-kelompok yang saling tidak tumpang tindih[3].
 - Density-Based Clustering : Metode klasterisasi yang mengelompokkan data berdasarkan kepadatan data[3].
 
-K-means Clustering
+**K-means Clustering**
 
 K-means Clustering adalah salah satu algoritma klasterisasi yang paling populer[2]. Algoritma ini bertujuan untuk membagi data ke dalam kelompok-kelompok yang saling tidak tumpang tindih, di mana setiap kelompok memiliki pusat kelompok (centroid) yang merupakan rata-rata dari data di dalam kelompok tersebut[1]. Langkah-langkah dalam K-means Clustering adalah sebagai berikut[5]:
 
@@ -24,5 +24,5 @@ Sumber:
 - [2] https://en.wikipedia.org/wiki/K-means_clustering
 - [3] https://www.simplilearn.com/tutorials/machine-learning-tutorial/k-means-clustering-algorithm
 - [4] https://www.edureka.co/blog/k-means-clustering/
--[5]https://towardsdatascience.com/understanding-k-means-clustering-in-machine-learning6a6e67336aa1
+- [5]https://towardsdatascience.com/understanding-k-means-clustering-in-machine-learning6a6e67336aa1
 - [6] https://neptune.ai/blog/k-means-clustering
