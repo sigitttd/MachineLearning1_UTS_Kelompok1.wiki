@@ -1,4 +1,4 @@
-Unsupervised learning## 
+## Unsupervised learning
 Unsupervised learning atau pembelajaran tak terarah adalah teknik pembelajaran mesin di mana pengguna tidak perlu mengawasi modelnya. Sebaliknya, pembelajaran tak terarah memungkinkan model bekerja sendiri untuk menemukan pola dan informasi yang sebelumnya tidak terdeteksi, terutama yang berkaitan dengan data yang tidak berlabel.
 
 Ada beberapa jenis unsupervised learning yang umum digunakan dalam machine learning. Dua jenis utama adalah clustering (pengelompokan) dan dimensionality reduction (pengurangan dimensi). Berikut adalah penjelasan singkat tentang keduanya:
@@ -40,7 +40,7 @@ Subkelompok pasien kanker yang dikelompokkan berdasarkan pengukuran ekspresi gen
 Kelompok pembelanja berdasarkan riwayat penelusuran dan pembelian mereka
 Kelompok film berdasarkan peringkat yang diberikan oleh penonton film
 
-PCA## 
+## PCA
 PCA adalah teknik statistik yang bertujuan untuk mengurangi dimensi dataset sambil mempertahankan struktur dan informasi esensialnya. Dengan memproyeksikan data dimensi tinggi ke subruang dimensi rendah, PCA membantu mengungkap fitur dan [pola paling signifikan yang ada dalam data.
 Principal Component Analysis (PCA) memiliki beberapa kegunaan penting dalam analisis data dan machine learning, terutama dalam konteks pengurangan dimensi. 
 Berikut adalah beberapa kegunaan utama PCA:
