@@ -1,24 +1,48 @@
-Unsupervised learning adalah suatu pendekatan dalam machine learning di mana model atau algoritma diberikan data tanpa label atau anotasi yang jelas. Dalam unsupervised learning, tujuan utamanya adalah untuk menemukan pola atau struktur tersembunyi dalam data tanpa panduan atau petunjuk eksternal.
-
-Dengan kata lain, algoritma unsupervised learning berusaha untuk mengelompokkan atau menggolongkan data tanpa memiliki informasi sebelumnya tentang kelas atau kategori yang diharapkan. Salah satu tugas umum dalam unsupervised learning adalah pengelompokan data, di mana algoritma mencoba untuk mengelompokkan data ke dalam kategori atau kluster yang serupa berdasarkan kesamaan fitur.
+Unsupervised learning atau pembelajaran tak terarah adalah teknik pembelajaran mesin di mana pengguna tidak perlu mengawasi modelnya. Sebaliknya, pembelajaran tak terarah memungkinkan model bekerja sendiri untuk menemukan pola dan informasi yang sebelumnya tidak terdeteksi, terutama yang berkaitan dengan data yang tidak berlabel.
 
 Ada beberapa jenis unsupervised learning yang umum digunakan dalam machine learning. Dua jenis utama adalah clustering (pengelompokan) dan dimensionality reduction (pengurangan dimensi). Berikut adalah penjelasan singkat tentang keduanya:
 
-1) Clustering (Pengelompokan):
+1. Exclusive (Partitioning)
+Dalam metode clustering yang satu ini, data dikelompokkan sedemikian rupa sehingga satu data hanya dapat dimiliki oleh satu kluster saja.
 
-a) K-Means Clustering: Algoritma ini mencoba untuk membagi data ke dalam k kelompok atau kluster berdasarkan kemiripan fitur. Setiap kelompok memiliki pusat massa sendiri.
-b) Hierarchical Clustering: Pendekatan ini membangun hirarki kelompok, mulai dari satu titik hingga seluruh dataset. Dua jenis hierarchical clustering adalah agglomerative (menggabungkan kelompok) dan divisive (memisahkan kelompok).
+Contoh: K-means
 
-2) Dimensionality Reduction (Pengurangan Dimensi):
+2. Agglomerative
+Dalam teknik clustering ini, setiap data adalah sebuah kluster. Penggabungan berulang antara dua kluster terdekat mengurangi jumlah kluster.
 
-a) Principal Component Analysis (PCA): Mengurangi dimensi data dengan mengidentifikasi arah utama variasi. Komponen utama tersebut dapat digunakan untuk merepresentasikan data dengan jumlah dimensi yang lebih rendah.
-b) t-Distributed Stochastic Neighbor Embedding (t-SNE): Digunakan untuk memetakan data ke dalam ruang yang lebih rendah dimensi, dengan mempertahankan struktur jarak relatif antara poin-poin data.
-c) Autoencoders: Jenis neural network yang digunakan untuk pengurangan dimensi dengan meretas data ke dalam representasi yang lebih kompak.
+Contoh: Hierarchical cluster
+
+3. Overlapping
+Dalam teknik ini, himpunan fuzzy digunakan untuk mengelompokkan data. Setiap titik dapat dimiliki oleh dua kluster atau lebih dengan derajat keanggotaan yang berbeda.
+
+Di sini, data akan dikaitkan dengan nilai keanggotaan yang sesuai.
+
+Contoh: Fuzzy C-Means
+
+4. Probabilistic
+Teknik ini menggunakan distribusi probabilitas untuk membuat cluster
+
+Contoh: Keyword di bawah ini
+
+“sepatu pria.”
+“sepatu wanita.”
+“sarung tangan wanita.”
+“sarung tangan pria.”
+dapat dikelompokkan menjadi dua kategori “sepatu” dan “sarung tangan” atau “pria” dan “wanita.”
+
+5. Association
+Aturan asosiasi memungkinkan kamu untuk membuat asosiasi di antara objek data di dalam database besar. Teknik pembelajaran tak terarah ini adalah tentang menemukan hubungan yang menarik antara variabel dalam database besar. Misalnya, orang yang membeli rumah baru kemungkinan besar akan membeli perabotan baru.
+
+Contoh lain:
+
+Subkelompok pasien kanker yang dikelompokkan berdasarkan pengukuran ekspresi gen mereka
+Kelompok pembelanja berdasarkan riwayat penelusuran dan pembelian mereka
+Kelompok film berdasarkan peringkat yang diberikan oleh penonton film
 
 PCA
-PCA atau Principal Component Analysis (Analisis Komponen Utama), adalah sebuah teknik dalam statistika dan machine learning yang digunakan untuk mengurangi dimensi dari dataset yang kompleks, sambil mempertahankan informasi yang paling signifikan. PCA bertujuan untuk mengidentifikasi arah-arah (komponen-komponen utama) dalam data yang memiliki variasi maksimum.
-
-Principal Component Analysis (PCA) memiliki beberapa kegunaan penting dalam analisis data dan machine learning, terutama dalam konteks pengurangan dimensi. Berikut adalah beberapa kegunaan utama PCA:
+PCA adalah teknik statistik yang bertujuan untuk mengurangi dimensi dataset sambil mempertahankan struktur dan informasi esensialnya. Dengan memproyeksikan data dimensi tinggi ke subruang dimensi rendah, PCA membantu mengungkap fitur dan [pola paling signifikan yang ada dalam data.
+Principal Component Analysis (PCA) memiliki beberapa kegunaan penting dalam analisis data dan machine learning, terutama dalam konteks pengurangan dimensi. 
+Berikut adalah beberapa kegunaan utama PCA:
 
 1) Pengurangan Dimensi:
 Efisiensi Representasi Data: PCA membantu mengidentifikasi arah-arah utama variasi dalam data. Dengan memilih komponen utama yang paling penting, PCA memungkinkan kita merepresentasikan data dalam dimensi yang lebih rendah tanpa kehilangan sebagian besar informasi.
@@ -43,14 +67,16 @@ Ekstraksi Fitur: PCA dapat digunakan untuk menghasilkan fitur-fitur baru yang me
 
 Langkah-langkah utama dalam PCA adalah sebagai berikut:
 
-1) Standardisasi Data: Memastikan bahwa semua variabel dalam dataset memiliki skala yang serupa, sehingga tidak ada variabel yang mendominasi yang lainnya.
+1. Data Preprocessing: ini dimulai dengan standardisasi atau normalisasi dataset untuk memastikan bahwa setiap fitur berkontribusi secara proporsional terhadap analisis. Langkah ini melibatkan pemusatan rata-rata dan penskalaan data agar memiliki rata-rata nol dan varian satuan.
 
-2) Perhitungan Matriks Kovarian: Matriks kovarian digunakan untuk menilai hubungan antara variabel-variabel dalam dataset.
+2. Perhitungan Matriks Kovarian: Langkah selanjutnya melibatkan komputasi matriks kovarians, yang mengukur hubungan antara pasangan variabel dalam kumpulan data. Matriks kovarian memberikan wawasan tentang kekuatan dan arah hubungan linier antar variabel.
 
-3) Perhitungan Vektor dan Nilai Eigen: Melalui analisis nilai dan vektor eigen dari matriks kovarian, PCA menemukan komponen-komponen utama, yaitu arah-arah di mana data memiliki variasi maksimum.
+3. Dekomposisi Nilai Eigen: Pada langkah ini, matriks kovarian didekomposisi menjadi vektor eigen dan nilai eigennya. Vektor eigen mewakili arah di mana data paling bervariasi, sedangkan nilai eigen menghitung jumlah varians yang dijelaskan oleh masing-masing vektor eigen.
 
-4) Proyeksi Data ke dalam Ruang Komponen Utama: Data asli diproyeksikan ke dalam ruang yang terdefinisi oleh komponen-komponen utama yang telah diidentifikasi.
+4. Pemilihan Komponen Utama: Vektor eigen dengan nilai eigen tertinggi, dikenal sebagai komponen utama, menangkap variasi paling signifikan dalam data. Komponen utama ini membentuk sistem koordinat baru yang dapat secara efektif merepresentasikan data asli dalam ruang berdimensi lebih rendah.
+
+5. Pengurangan Dimensi: Akhirnya, kumpulan data asli diproyeksikan ke komponen utama yang dipilih, sehingga mengurangi dimensinya. Jumlah komponen utama yang dipertahankan menentukan dimensi dari kumpulan data yang diubah.
 
 
-Unsupervise Learning : https://www.jurnal.iaii.or.id/index.php/RESTI/article/view/3552
-PCA : https://ojs.uma.ac.id/index.php/jite/article/view/3132
+Unsupervise Learning : https://greatnusa.com/artikel/unsupervised-learning-adalah/
+PCA : https://lp2m.uma.ac.id/2023/06/14/principal-component-analysis-pca-definisi-dan-penjelasannya/
